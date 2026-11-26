@@ -12,3 +12,6 @@ desktop.ini
 /*.jpeg
 /woodhouse grill logo.jpg
 /reference/
+
+# hand-upload bundle built by make-upload.ps1
+/upload/

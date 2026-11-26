@@ -17,6 +17,14 @@ Then open http://localhost:5180.
 
 `.vercelignore` keeps the dev tools and source images out of the deployment.
 
+### Uploading by hand instead
+```powershell
+powershell -ExecutionPolicy Bypass -File .\make-upload.ps1
+```
+This builds `upload/woodhouse-grill/` (and a `.zip`) containing only the files the live site needs, with its own `vercel.json`. Upload that folder's contents as the site root. Rerun the script after every change.
+
+Web Analytics: the snippet at the end of `<head>` in `site/index.html` loads `/_vercel/insights/script.js`, which Vercel only serves after Web Analytics is enabled for the project and a new deployment is made.
+
 ## Project layout
 ```
 site/

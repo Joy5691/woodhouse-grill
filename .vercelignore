@@ -5,3 +5,5 @@ site/assets/dishes/
 site/assets/logo/*.png
 site/assets/logo/logo-original.jpg
 dev-server.js
+make-upload.ps1
+upload/
